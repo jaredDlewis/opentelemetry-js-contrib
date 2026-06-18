@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.30.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/winston-transport-v0.29.0...winston-transport-v0.30.0) (2026-06-18)
+
+
+### Features
+
+* **logging:** support otel.event.name in log bridges ([#3561](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3561)) ([d2aab2f](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/d2aab2ffd26e2c3541a648fdb71d7cb1a88ececd))
+
 ## [0.29.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/winston-transport-v0.28.0...winston-transport-v0.29.0) (2026-06-11)
 
 
